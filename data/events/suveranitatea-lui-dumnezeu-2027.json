@@ -5,13 +5,9 @@
   "location": "Bruxelles, Belgia",
   "description": "Conferința 5 Sola Belgia, dedicată suveranității lui Dumnezeu.",
   "image": "/images/events/suveranitatea-lui-dumnezeu.webp",
+  "registrationClosed": false,
   "stripeLink": "https://belgia-5sola.zite.so/",
   "speakers": [
-    {
-      "name": "Andrei Croitoru",
-      "role": "Învățător în biserica baptistă Logos din Chicago",
-      "image": "/images/echipa/andrei.webp"
-    },
     {
       "name": "Andrei Sava",
       "role": "Pastor",
@@ -38,7 +34,6 @@
       "image": "/images/echipa/lucian.webp"
     }
   ],
-  "topics": [],
   "schedule": [
     {
       "day": "Ziua 1 — Vineri, 29 Ianuarie",
